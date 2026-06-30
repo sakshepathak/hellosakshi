@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+
+# editor / build cruft
+.vscode/*
+!.vscode/extensions.json
+*.tsbuildinfo
+
+# local backup of the original plain-HTML version (not for the public repo)
+_static-version/
+
+# Vercel
+.vercel
