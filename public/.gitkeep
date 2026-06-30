@@ -1,0 +1,2 @@
+# Put static assets here (they're served from the site root).
+# Drop your resume.pdf here, then set LINKS.resume = "resume.pdf" in src/data.ts
